@@ -1,0 +1,40 @@
+body{
+    background-color: black;
+    color: yellow;
+    margin: 0px;
+    padding: 0px;
+}
+
+h1:hover{
+text-transform: lowercase;
+direction: rtl;
+letter-spacing: 20px;
+text-shadow: 8px 8px 6px red;
+}
+
+
+
+ul{
+font-family: sans-serif, Arial, cursive;
+font-style: oblique;
+font-variant: small-caps;
+border: 20px 20px 20px ;
+border-width: 2px;
+border-bottom: -20px;
+border-style: dotted;
+border-radius: 100%;
+padding: 10px;
+padding-top: -30px;
+margin-right: 600px;
+margin-top: -120px;
+margin-left: 600px;
+}
+
+p{
+    color: blue;
+     font-weight: bold;
+     font-size: 24px;
+     word-spacing: 10px;
+     text-indent: 120px;
+     text-align: center;
+}

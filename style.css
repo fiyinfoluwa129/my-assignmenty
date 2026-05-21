@@ -1,0 +1,27 @@
+body{
+    background-color: black;
+    color: yellowgreen;
+    text-decoration: none;
+}
+a{
+    text-decoration: none;
+    color: yellowgreen;
+    
+}
+
+a:hover{
+    font-family: cursive;
+    font-style: oblique;
+    direction: ltr;
+    color: blue;
+    text-shadow: 6px 6px 6px red;
+}
+
+marquee{
+    color: red;
+    background:none;
+    
+    font-size: 90px;
+    font-style: oblique;
+    
+}

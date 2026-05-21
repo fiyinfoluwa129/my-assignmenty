@@ -1,0 +1,40 @@
+body{
+    
+    margin: 0px;
+    padding: 0px;
+    background-image: url(mountain.png);
+    background-repeat: no-repeat;
+    background-size: cover;
+    color: red;
+}
+
+
+form{
+border: 1px;
+border-style: solid;
+padding-left: 32px;
+padding-right: 32px;
+padding-bottom: 12em;
+margin-top: 12em;
+margin-left: 250px;
+margin-right: 250px;
+word-spacing: 2em;
+background-color: rgba(225,225,225,0.1);
+border-radius: 20px;
+border-color: black;
+}
+
+a{
+    text-decoration: none;
+    color: red;
+}
+
+.camry{
+    border: 4px;
+    border-style: solid;
+    padding-right: 45px;
+    padding-left:45px ;
+    color: blue;
+    background-color: brown;
+    border-color: black;
+}
